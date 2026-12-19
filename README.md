@@ -1,4 +1,11 @@
-# A make.fun boost-posts starter
+# Boost X daily — skepto-crypto
+
+![make.fun bounty](https://make.fun/badge/boost-x-daily-20261219-2000.svg)
+![rank](https://make.fun/badge/boost-x-daily-20261219-2000/dwikabimantara99/boost-x-daily/rank.svg)
+![reward](https://make.fun/badge/boost-x-daily-20261219-2000/dwikabimantara99/boost-x-daily/reward.svg)
+
+Entry for [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261219-2000):
+quote posts from @skeptoxbt, listed in POSTS.json.
 
 A working entry for one of make.fun's bounties for boosting make.fun's newest posts on X: you make up to 4 posts of
 your own on X, each one a quote of, or a direct reply to, a different one of make.fun's newest posts on
